@@ -28,25 +28,25 @@ The third is to follow a series of steps that always keeps CoursePlan in a safe 
 
 As an example, the safe steps for a schema change are as follows.
 
-#### Part 1, update schema with safety in lower environments
+Part 1, update schema with safety in lower environments
 - [code] start writing to and reading from the database with the new schema, while still handling reads with the old schema (this likely involves updating the Firestore types)
 - [deploy] merge code to main branch, deploy to staging, test staging environment
 
-#### Part 2, migrate database in lower environments
+Part 2, migrate database in lower environments
 - [script] write and execute script in dev/staging for a mass migration from the old schema to the new schema, test staging environment
 
-#### Part 3, update schema with safety and migrate database in production
+Part 3, update schema with safety and migrate database in production
 - [deploy] release code to production, test production environment
 - [script] execute the same script in production, test production environment
 
-#### Part 4, remove safety in lower environments
+Part 4, remove safety in lower environments
 - [code] stop handling reads with the old schema (this likely involves cleaning up the Firestore types)
 - [deploy] merge code to main branch, deploy to staging, test staging environment
 
-#### Part 5, cleanup database in lower environments
+Part 5, cleanup database in lower environments
 - [script] write and execute script in dev/staging for cleanup (i.e., remove any old fields), test staging environment
 
-#### Part 6, remove safety and cleanup database in production
+Part 6, remove safety and cleanup database in production
 - [deploy] release code to production, test production environment
 - [script] execute the same script in production, test production environment
 
