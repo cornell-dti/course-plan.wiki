@@ -3,3 +3,4 @@
 * Requirements
   * [Requirement Computation](https://github.com/cornell-dti/course-plan/wiki/Requirement-Computation)
 * [Feature Flags](https://github.com/cornell-dti/course-plan/wiki/Feature-Flags)
+* [Style Guide](https://github.com/cornell-dti/course-plan/wiki/Style-Guide)
