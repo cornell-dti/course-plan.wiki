@@ -5,4 +5,4 @@
 * [Database](https://github.com/cornell-dti/course-plan/wiki/Database)
 * [Global Store](https://github.com/cornell-dti/course-plan/wiki/Global-Store)
 * [Feature Flags](https://github.com/cornell-dti/course-plan/wiki/Feature-Flags)
-* [Style Guide](https://github.com/cornell-dti/course-plan/wiki/Style-Guide)
+* [Code Quality](https://github.com/cornell-dti/course-plan/wiki/Code-Quality)
