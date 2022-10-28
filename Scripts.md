@@ -31,7 +31,8 @@ indiscriminately across collections and users. Therefore, we use an admin
 Firebase configuration (via Firebase service accounts), which is different from
 the app-level Firebase configuration. There are different service accounts for
 different environments. To run a database script on production, the environment
-variable `PROD` should have the value `’true'`. In Github workflows, it’s
+variable `PROD` should have the value `'true'`. A dev can achieve this by 
+typing `export PROD=true` in their terminal. In Github workflows, it’s 
 important to set a custom service account since there are no service account
 files in the workflow environment. So, the environment variable
 `SERVICE_ACCOUNT` should be set to an environment-specific service account
