@@ -36,8 +36,7 @@ algorithm to build the requirement graph.
 
 ### Requirement Fulfillment Progress
 
-The fulfillment progress can be considered as simple tuple `(# of XYZ fulfilled,
-# of XYZ required)`, where `XYZ` can be courses or credits.
+The fulfillment progress can be considered as simple tuple `(# of XYZ fulfilled, # of XYZ required)`, where `XYZ` can be courses or credits.
 
 ### Requirement Graph
 
